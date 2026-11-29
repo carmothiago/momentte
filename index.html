@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Momenttê | Fotografia e Filmagem</title>
+<meta name="description" content="Momenttê: fotografia e filmagem para casamentos, eventos e marcas. Veja o portfólio e peça um orçamento.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#portfolio">Ir para o portfólio</a>
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Momenttê, início"><img src="img/logo.png" alt="" width="44" height="44">Momenttê</a>
+  <nav aria-label="Principal">
+    <a href="#portfolio">Portfólio</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <img class="hero-logo" src="img/logo.png" alt="Logo da Momenttê: uma fita prateada que forma a letra M">
+  <h1>Momentos que ficam em movimento.</h1>
+  <p>Fotografia e filmagem para casamentos, eventos e marcas.</p>
+  <a class="botao" href="#portfolio">Ver portfólio</a>
+</section>
+
+<section class="secao" id="portfolio">
+  <h2>Portfólio</h2>
+  <div class="filtros" role="group" aria-label="Filtrar trabalhos">
+    <button class="on" data-f="todos" aria-pressed="true">Tudo</button>
+    <button data-f="foto" aria-pressed="false">Fotografia</button>
+    <button data-f="video" aria-pressed="false">Filmagem</button>
+  </div>
+  <div class="grade">
+    <!-- Troque cada --img pelo caminho da sua foto. Use class="item video" para filmagem e coloque o link no href. -->
+    <a class="item foto alto"  href="#portfolio" style="--img:url(img/portfolio/foto-1.jpg)"><span>Casamento</span></a>
+    <a class="item video larg" href="#portfolio" style="--img:url(img/portfolio/video-1.jpg)"><span>Filme de casamento</span></a>
+    <a class="item foto"       href="#portfolio" style="--img:url(img/portfolio/foto-2.jpg)"><span>Retrato</span></a>
+    <a class="item foto alto"  href="#portfolio" style="--img:url(img/portfolio/foto-3.jpg)"><span>Evento</span></a>
+    <a class="item video"      href="#portfolio" style="--img:url(img/portfolio/video-2.jpg)"><span>Institucional</span></a>
+    <a class="item foto larg"  href="#portfolio" style="--img:url(img/portfolio/foto-4.jpg)"><span>Moda</span></a>
+    <a class="item foto"       href="#portfolio" style="--img:url(img/portfolio/foto-5.jpg)"><span>Noturno</span></a>
+    <a class="item video larg" href="#portfolio" style="--img:url(img/portfolio/video-3.jpg)"><span>Aftermovie</span></a>
+  </div>
+</section>
+
+<section class="secao" id="servicos">
+  <h2>Serviços</h2>
+  <ul class="servicos">
+    <li><h3>Fotografia</h3><p>Casamentos, eventos, retratos e ensaios, com edição e entrega em galeria online.</p></li>
+    <li><h3>Filmagem</h3><p>Filmes de casamento, aftermovies e vídeos para marcas, com captação e edição.</p></li>
+    <li><h3>Cobertura completa</h3><p>Foto e vídeo juntos, com a mesma equipe e o mesmo olhar do começo ao fim.</p></li>
+  </ul>
+</section>
+
+<section class="secao sobre" id="sobre">
+  <h2>Sobre</h2>
+  <p>A Momenttê registra o instante exato em que algo acontece, e também o que vem antes e depois dele. Escreva aqui a sua história, sua região de atendimento e o que torna o seu trabalho diferente.</p>
+</section>
+
+<section class="secao contato" id="contato">
+  <h2>Vamos conversar?</h2>
+  <p>Conte a data, o local e o tipo de trabalho. Respondemos com um orçamento.</p>
+  <div class="links">
+    <a class="botao" href="https://wa.me/5512999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Momentt%C3%AA." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    <a href="mailto:contato@momentte.com.br">contato@momentte.com.br</a>
+    <a href="https://instagram.com/momentte" target="_blank" rel="noopener">@momentte</a>
+  </div>
+</section>
+</main>
+
+<footer><img src="img/logo.png" alt="" width="32" height="32"><span>© <span id="ano">2026</span> Momenttê. Todos os direitos reservados.</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
